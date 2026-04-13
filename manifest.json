@@ -1,0 +1,10 @@
+{
+	"id": "tag-kanban",
+	"name": "Tag Kanban",
+	"version": "0.1.0",
+	"minAppVersion": "0.15.0",
+	"description": "通过看板拖拽快速管理文件标签",
+	"author": "Your Name",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
